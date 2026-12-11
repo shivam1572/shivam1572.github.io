@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.shivclasses.app",
+        "sha256_cert_fingerprints": ["3D:12:EC:6A:14:40:A5:9A:33:08:88:28:AE:8A:F4:7E:F8:9A:47:CD:C8:D4:C2:44:EC:E2:07:04:BD:2B:DF:F7"]
+      }
+    }]
